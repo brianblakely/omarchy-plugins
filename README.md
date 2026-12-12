@@ -97,4 +97,5 @@ against
 | [Omaudit Status](<https://github.com/godhiraj-code/omarchy-omaudit-status.git>) | Dhiraj Das | Summarizes Omaudit plugin risk and capability drift. |
 | [Peek](<https://github.com/brianblakely/peek.git>) | Brian Blakely | Fades floating Hyprland windows to minimal opacity so you can see and interact with the content underneath |
 | [World Time](<https://github.com/mwikala/omarchy-world-time.git>) | Mwikala Kangwa | Compare a selected time across time zones. |
+| [Worldpoint](<https://github.com/nathankramm/omarchy-worldpoint.git>) | nathankramm | Time &amp; Space: screen time and disk space in one bar icon. Per-app time hour by hour, exact free space with a forecast and safe cleanup, and the apps you never open that still take space. All local. Worldpoint replaces Kanso Screen Time and Kanso Disk Space. |
 <!-- END GENERATED PLUGIN CATALOG -->
